@@ -1,0 +1,1 @@
+- [의료 데이터 활용의 열쇠-youtube](https://www.youtube.com/hashtag/%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%ED%8F%AC%EB%9F%BC)
