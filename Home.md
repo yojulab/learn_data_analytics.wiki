@@ -1,4 +1,7 @@
 ![https://towardsdatascience.com/introduction-to-statistics-e9d72d818745](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*mgXvzNcwfpnBawI6XTkVRg.png)
+### 데이터 분석 시 고려점
+- 데이터 구조 : index, column, values
+- 어떤 데이터로 정렬 및 쌓였는가 ? 중복/시계열 여부 
 
 ### 데이터 분석의 본질
 데이터 분석의 관점? 우리가 데이터를 통해서 얻고자 하는 것
