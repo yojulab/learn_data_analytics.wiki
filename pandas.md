@@ -3,3 +3,22 @@
 + [git](https://github.com/KeithGalli/pandas)
 
 #### pandas 문법 [파이썬 코딩 무료 강의 (활용편5) start~2:55:00](https://youtu.be/PjhlUzp_cU0)
+
+#### 이해 위한 필요 설명
+Series = list
+DataFrame = dict
+dataframe.describe() :  각 항목 그래프로 표현, 설명
+#### package
+```
+numpy
+[pandas.DataFrame.replace](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.replace.html)  
+to_save(.., encoding='utf-8-sig')
+dataframe.dropna(.., subset=?, thresh=?)
+dataframe.fillna(value=alt)   # alt='age':0,'gender':'U'
+dataframe.get_dummies()
+dataframe.to_datetime()
+dataframe.query()
+dataframe.merge(), concate()
+dataframe.group()
+dataframe.pivot_table()
+```
