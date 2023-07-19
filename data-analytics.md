@@ -1,3 +1,4 @@
+- refer : [데이터분석 잘하려면 개발능력보다 관점이 더 중요하다(f. 차경진 한양대 교수)](https://youtu.be/kBIR8hzAWws)
 
 ### 기술통계분석 : 측정변수 분포 확인
 #### 빈도분석(Frequencies Analysis) : 
