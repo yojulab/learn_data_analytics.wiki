@@ -1,1 +1,2 @@
 - [데이터분석 잘하려면 개발능력보다 관점이 더 중요하다(f. 차경진 한양대 교수)](https://youtu.be/kBIR8hzAWws)
+- [의료 데이터 활용의 열쇠-youtube](https://www.youtube.com/hashtag/%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%ED%8F%AC%EB%9F%BC)
