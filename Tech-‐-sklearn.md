@@ -20,7 +20,7 @@ print(predictedCO2)
 |분류 | 설명 | 비고|
 |-- | -- |--|
 |regression | [multiple_regression](https://www.w3schools.com/python/python_ml_multiple_regression.asp) |[Linear](https://www.w3schools.com/python/python_ml_linear_regression.asp), [Polynomial](https://www.w3schools.com/python/python_ml_polynomial_regression.asp)|
-|Classfication | [DecisionTree](https://www.w3schools.com/python/python_ml_decision_tree.asp), [Logistic Regression](https://www.w3schools.com/python/python_ml_logistic_regression.asp) |--|
+|Classfication | [DecisionTree](https://www.w3schools.com/python/python_ml_decision_tree.asp), [Logistic Regression](https://www.w3schools.com/python/python_ml_logistic_regression.asp) |[youtube-트리 구조 그리기 및 설명 변수 중요도](https://www.youtube.com/hashtag/%ED%8C%8C%EC%9D%B4%EC%8D%AC)|
 | Clustering | [Hierarchical](https://www.w3schools.com/python/python_ml_hierarchial_clustering.asp), [KNN](https://www.w3schools.com/python/python_ml_knn.asp) |--|
 
 ### Intermediate 
