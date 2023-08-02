@@ -1,3 +1,4 @@
+### So What? 에 대한 답변
 - 데이터분석 : 여러가지 정보/자료들 분석
 - refer : [youtube-[실무] Python 활용 제조/공정 실무 데이터 마이닝 (기계학습)](https://youtube.com/playlist?list=PLhdHuKlSngGzqelaQv7byMNLhtqqqeNqO)
 
