@@ -5,6 +5,7 @@
 - [Graph Viz Platform](https://gephi.org/)
 
 #### trends
+- [세계소비자가격비교](https://www.numbeo.com/)
 - https://trends.google.com/trends/
 - https://datalab.naver.com/
 - https://some.co.kr/
